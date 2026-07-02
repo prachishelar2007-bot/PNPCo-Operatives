@@ -1,0 +1,2533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PNP Co-operatives | AI/ML Engineer & Generative AI Specialist</title>
+  <meta name="description" content="Portfolio of PNP Co-operatives - AI/ML Engineer and Generative AI Specialist. Expert in LLMs, Deep Learning, Computer Vision, and MLOps. Indra College CGPA 9.41.">
+  
+  <!-- Google Fonts: Outfit for clean display, JetBrains Mono for code elements -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ==========================================
+       1. DESIGN SYSTEM & ROOT VARIABLES
+       ========================================== */
+    :root {
+      --bg-primary: #030712;
+      --bg-secondary: #0b1528;
+      --bg-card: rgba(15, 23, 42, 0.45);
+      --bg-card-hover: rgba(20, 30, 54, 0.6);
+      --border-color: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(0, 242, 254, 0.3);
+      
+      --accent-cyan: #00f2fe;
+      --accent-blue: #00d2ff;
+      --accent-purple: #7928ca;
+      --accent-glow: rgba(0, 242, 254, 0.15);
+      
+      --text-primary: #f3f4f6;
+      --text-secondary: #9ca3af;
+      --text-muted: #6b7280;
+      
+      --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      
+      --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-quick: all 0.2s ease;
+      
+      --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+      --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      --shadow-glow: 0 0 20px 0 rgba(0, 242, 254, 0.25);
+    }
+
+    /* ==========================================
+       2. GENERAL RESETS & STYLING
+       ========================================== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: auto; /* Handled via JS smooth scroll for offset controls */
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      overflow-x: hidden;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Selection Color */
+    ::selection {
+      background-color: rgba(0, 242, 254, 0.2);
+      color: var(--accent-cyan);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-primary);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 5px;
+      border: 2px solid var(--bg-primary);
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334155;
+    }
+
+    /* Typography Utilities */
+    h1, h2, h3, h4, h5, h6 {
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--transition-quick);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* Section Utilities */
+    section {
+      padding: 8rem 0;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 5rem;
+    }
+
+    .section-subtitle {
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      color: var(--accent-cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--text-primary);
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-purple));
+      border-radius: 2px;
+    }
+
+    /* Badges & Glowing Elements */
+    .glow-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(0, 242, 254, 0.08);
+      border: 1px solid rgba(0, 242, 254, 0.2);
+      color: var(--accent-cyan);
+      padding: 0.5rem 1.25rem;
+      border-radius: 100px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      box-shadow: 0 0 15px rgba(0, 242, 254, 0.05);
+      backdrop-filter: blur(10px);
+      transition: var(--transition-smooth);
+    }
+
+    .glow-badge:hover {
+      box-shadow: var(--shadow-glow);
+      border-color: var(--accent-cyan);
+    }
+
+    /* Glassmorphic Cards */
+    .glass-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: var(--transition-smooth);
+    }
+
+    .glass-card:hover {
+      border-color: var(--border-hover);
+      background: var(--bg-card-hover);
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4), 0 0 15px rgba(0, 242, 254, 0.05);
+    }
+
+    /* Gradient Text */
+    .text-gradient {
+      background: linear-gradient(135deg, #ffffff 10%, #a5b4fc 50%, var(--accent-cyan) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .text-accent-gradient {
+      background: linear-gradient(135deg, var(--accent-cyan) 0%, var(--accent-blue) 40%, var(--accent-purple) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      padding: 0.85rem 2rem;
+      border-radius: 50px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      position: relative;
+      overflow: hidden;
+      border: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue));
+      color: #030712;
+      box-shadow: 0 4px 20px rgba(0, 242, 254, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(0, 242, 254, 0.45);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-primary);
+      border: 1px solid var(--border-color);
+      backdrop-filter: blur(5px);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================
+       3. NAVIGATION BAR
+       ========================================== */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: var(--transition-smooth);
+      border-bottom: 1px solid transparent;
+      padding: 1.5rem 0;
+    }
+
+    header.scrolled {
+      background: rgba(3, 7, 18, 0.75);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 1rem 0;
+      box-shadow: var(--shadow-md);
+    }
+
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      letter-spacing: -0.03em;
+    }
+
+    .logo-dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--accent-cyan);
+      border-radius: 50%;
+      display: inline-block;
+      box-shadow: 0 0 10px var(--accent-cyan);
+      animation: pulse 2s infinite;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      position: relative;
+      padding: 0.25rem 0;
+    }
+
+    .nav-link:hover {
+      color: var(--text-primary);
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-purple));
+      transition: var(--transition-smooth);
+      border-radius: 2px;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Hamburger Menu Toggle */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      width: 30px;
+      height: 24px;
+      position: relative;
+      z-index: 1001;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: var(--text-primary);
+      position: absolute;
+      left: 0;
+      transition: var(--transition-smooth);
+    }
+
+    .menu-toggle span:nth-child(1) { top: 0; }
+    .menu-toggle span:nth-child(2) { top: 11px; }
+    .menu-toggle span:nth-child(3) { top: 22px; }
+
+    .menu-toggle.active span:nth-child(1) {
+      transform: translateY(11px) rotate(45deg);
+      background-color: var(--accent-cyan);
+    }
+    .menu-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+    .menu-toggle.active span:nth-child(3) {
+      transform: translateY(-11px) rotate(-45deg);
+      background-color: var(--accent-cyan);
+    }
+
+    /* ==========================================
+       4. HERO SECTION WITH CANVAS PARTICLES
+       ========================================== */
+    .hero-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 8rem;
+      padding-bottom: 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Background Canvas */
+    #particles-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .hero-bg-glow {
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0, 242, 254, 0.08) 0%, rgba(121, 40, 202, 0.03) 50%, rgba(3, 7, 18, 0) 100%);
+      top: -10%;
+      right: -10%;
+      z-index: 0;
+      pointer-events: none;
+      filter: blur(80px);
+    }
+
+    .hero-section .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .hero-title-prefix {
+      font-family: var(--font-mono);
+      color: var(--accent-cyan);
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      display: block;
+      letter-spacing: 0.1em;
+    }
+
+    .hero-title {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.25rem, 2vw, 1.8rem);
+      color: var(--text-secondary);
+      font-weight: 400;
+      margin-bottom: 2.5rem;
+      min-height: 2.7rem; /* Prevents layout shifting during typing */
+    }
+
+    .typing-cursor {
+      display: inline-block;
+      width: 3px;
+      height: 1.5rem;
+      background-color: var(--accent-cyan);
+      margin-left: 5px;
+      animation: blink 0.8s infinite;
+      vertical-align: middle;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 3rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    /* ==========================================
+       5. ABOUT ME SECTION
+       ========================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .about-text p {
+      color: var(--text-secondary);
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .about-text p strong {
+      color: var(--text-primary);
+    }
+
+    /* Premium interactive photo placeholder */
+    .avatar-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 340px;
+      margin: 0 auto;
+      aspect-ratio: 1;
+    }
+
+    .avatar-glow {
+      position: absolute;
+      top: -15px;
+      left: -15px;
+      right: -15px;
+      bottom: -15px;
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+      border-radius: 24px;
+      filter: blur(25px);
+      opacity: 0.35;
+      z-index: 0;
+      transition: var(--transition-smooth);
+    }
+
+    .avatar-container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      background: var(--bg-primary);
+      border-radius: 20px;
+      border: 1px solid var(--border-color);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-smooth);
+    }
+
+    .avatar-wrapper:hover .avatar-glow {
+      opacity: 0.6;
+      filter: blur(30px);
+    }
+
+    .avatar-wrapper:hover .avatar-container {
+      border-color: var(--accent-cyan);
+      transform: scale(1.02);
+    }
+
+    .profile-svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Profile SVG Animations */
+    .spin-slow {
+      transform-origin: center;
+      animation: spin 30s linear infinite;
+    }
+
+    .spin-reverse {
+      transform-origin: center;
+      animation: spin-back 20s linear infinite;
+    }
+
+    /* ==========================================
+       6. SKILLS SECTION
+       ========================================== */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .skills-category {
+      padding: 2.5rem;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .skills-category h3 {
+      font-size: 1.4rem;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1rem;
+    }
+
+    .skills-category h3 svg {
+      color: var(--accent-cyan);
+    }
+
+    .skills-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .skill-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .skill-info {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.95rem;
+    }
+
+    .skill-name {
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .skill-percentage {
+      font-family: var(--font-mono);
+      color: var(--accent-cyan);
+      font-size: 0.85rem;
+    }
+
+    .skill-bar-bg {
+      width: 100%;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .skill-bar-fill {
+      height: 100%;
+      border-radius: 10px;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-blue));
+      width: 0%; /* Populated by Intersection Observer JS */
+      transition: width 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+
+    /* Glow effect on the active bar */
+    .skill-bar-fill::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 4px;
+      height: 100%;
+      background: #ffffff;
+      box-shadow: 0 0 8px 2px var(--accent-cyan);
+    }
+
+    /* ==========================================
+       7. EDUCATION & CERTIFICATIONS
+       ========================================== */
+    .education-layout {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 4rem;
+    }
+
+    /* Left - Featured Indra College Box */
+    .featured-cert {
+      padding: 3rem;
+      border: 1px dashed rgba(0, 242, 254, 0.3);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .featured-cert-glow {
+      position: absolute;
+      top: -50px;
+      right: -50px;
+      width: 200px;
+      height: 200px;
+      background: radial-gradient(circle, rgba(0, 242, 254, 0.15) 0%, transparent 70%);
+      filter: blur(30px);
+      pointer-events: none;
+    }
+
+    .cert-badge-wrapper {
+      margin-bottom: 2rem;
+    }
+
+    .cert-college {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      color: var(--accent-cyan);
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+    }
+
+    .cert-title {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+
+    .cert-gpa {
+      font-size: 1.2rem;
+      color: var(--text-primary);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .gpa-highlight {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: #030712;
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-blue));
+      padding: 0.2rem 0.8rem;
+      border-radius: 4px;
+      box-shadow: var(--shadow-glow);
+    }
+
+    .cert-desc {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+    }
+
+    /* Right - Other Certifications timeline */
+    .cert-timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      position: relative;
+      padding-left: 2rem;
+    }
+
+    .cert-timeline::before {
+      content: '';
+      position: absolute;
+      left: 7px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .timeline-item {
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -29px;
+      top: 6px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--bg-primary);
+      border: 3px solid var(--accent-purple);
+      transition: var(--transition-quick);
+      z-index: 2;
+    }
+
+    .timeline-item:hover::before {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 8px var(--accent-cyan);
+    }
+
+    .timeline-date {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--accent-cyan);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .timeline-title {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .timeline-org {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================
+       8. FEATURED PROJECTS SECTION
+       ========================================== */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2.5rem;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      height: 100%;
+    }
+
+    /* Tech illustration block placeholder instead of broken image */
+    .project-image-box {
+      width: 100%;
+      height: 220px;
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.8), rgba(8, 15, 30, 0.9));
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-image-box::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 80% 20%, rgba(0, 242, 254, 0.1) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .project-illustration {
+      opacity: 0.35;
+      transition: var(--transition-smooth);
+      width: 80px;
+      height: 80px;
+      color: var(--accent-cyan);
+    }
+
+    .project-card:hover .project-illustration {
+      opacity: 0.75;
+      transform: scale(1.1);
+      color: var(--accent-blue);
+    }
+
+    .project-card:hover .project-image-box::after {
+      transform: translateX(100%);
+    }
+
+    /* Light streak effect on hover */
+    .project-image-box::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+      transition: transform 0.8s ease;
+    }
+
+    .project-info {
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .project-tag {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      color: var(--text-secondary);
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+    }
+
+    .project-name {
+      font-size: 1.4rem;
+      margin-bottom: 0.75rem;
+      transition: var(--transition-quick);
+    }
+
+    .project-card:hover .project-name {
+      color: var(--accent-cyan);
+    }
+
+    .project-desc {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+      flex-grow: 1;
+    }
+
+    .project-links {
+      display: flex;
+      gap: 1.5rem;
+      margin-top: auto;
+      border-top: 1px solid var(--border-color);
+      padding-top: 1.25rem;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .project-link:hover {
+      color: var(--accent-cyan);
+    }
+
+    /* ==========================================
+       9. WORK EXPERIENCE / FREELANCE
+       ========================================== */
+    .exp-timeline {
+      max-width: 900px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .exp-timeline::before {
+      content: '';
+      position: absolute;
+      left: 18px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .exp-item {
+      position: relative;
+      padding-left: 4rem;
+      margin-bottom: 4rem;
+    }
+
+    .exp-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .exp-marker {
+      position: absolute;
+      left: 9px;
+      top: 8px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--bg-primary);
+      border: 4px solid var(--accent-cyan);
+      box-shadow: 0 0 10px rgba(0, 242, 254, 0.3);
+      z-index: 2;
+      transition: var(--transition-smooth);
+    }
+
+    .exp-item:hover .exp-marker {
+      transform: scale(1.2);
+      border-color: var(--accent-purple);
+      box-shadow: 0 0 15px rgba(121, 40, 202, 0.6);
+    }
+
+    .exp-card {
+      padding: 2.5rem;
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .exp-title h3 {
+      font-size: 1.4rem;
+      color: var(--text-primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .exp-company {
+      font-weight: 500;
+      color: var(--accent-cyan);
+      font-size: 1rem;
+    }
+
+    .exp-date {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-color);
+      padding: 0.35rem 0.85rem;
+      border-radius: 30px;
+      color: var(--text-secondary);
+    }
+
+    .exp-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .exp-bullets li {
+      position: relative;
+      padding-left: 1.5rem;
+      color: var(--text-secondary);
+      font-size: 1rem;
+    }
+
+    .exp-bullets li::before {
+      content: '▹';
+      position: absolute;
+      left: 0;
+      color: var(--accent-cyan);
+    }
+
+    /* ==========================================
+       10. CONTACT SECTION & SOCIAL LINKS
+       ========================================== */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 4rem;
+    }
+
+    .contact-info-column {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .contact-blurb {
+      font-size: 1.15rem;
+      color: var(--text-secondary);
+      margin-bottom: 3rem;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      margin-bottom: 3rem;
+    }
+
+    .contact-detail-item {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .contact-icon-box {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-cyan);
+      transition: var(--transition-smooth);
+    }
+
+    .contact-detail-item:hover .contact-icon-box {
+      background: rgba(0, 242, 254, 0.08);
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+      box-shadow: var(--shadow-glow);
+    }
+
+    .contact-detail-content span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      display: block;
+      font-family: var(--font-mono);
+      text-transform: uppercase;
+    }
+
+    .contact-detail-content a, .contact-detail-content p {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .contact-detail-content a:hover {
+      color: var(--accent-cyan);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .social-icon {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+      transition: var(--transition-smooth);
+    }
+
+    .social-icon:hover {
+      color: #030712;
+      background: var(--accent-cyan);
+      border-color: var(--accent-cyan);
+      box-shadow: var(--shadow-glow);
+      transform: translateY(-3px);
+    }
+
+    /* Contact Form (Glassmorphic) */
+    .contact-form-card {
+      padding: 3rem;
+    }
+
+    .form-group-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-bottom: 0.5rem;
+      font-family: var(--font-sans);
+    }
+
+    .form-input {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 0.85rem 1.2rem;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      transition: var(--transition-quick);
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--accent-cyan);
+      background: rgba(255, 255, 255, 0.05);
+      box-shadow: 0 0 10px rgba(0, 242, 254, 0.1);
+    }
+
+    textarea.form-input {
+      resize: vertical;
+      min-height: 150px;
+    }
+
+    .btn-submit {
+      width: 100%;
+    }
+
+    /* ==========================================
+       11. FOOTER
+       ========================================== */
+    footer {
+      border-top: 1px solid var(--border-color);
+      padding: 4rem 0;
+      background-color: #020610;
+    }
+
+    .footer-layout {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-copy {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .back-to-top {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+      transition: var(--transition-smooth);
+      cursor: pointer;
+    }
+
+    .back-to-top:hover {
+      background: rgba(0, 242, 254, 0.08);
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+      transform: translateY(-3px);
+    }
+
+    /* ==========================================
+       12. INTERACTION & ANIMATION STYLING
+       ========================================== */
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.3); opacity: 0.6; }
+    }
+
+    @keyframes spin {
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes spin-back {
+      100% { transform: rotate(-360deg); }
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Reveal animations via Intersection Observer */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.reveal-left {
+      transform: translateX(-50px);
+    }
+
+    .reveal.reveal-right {
+      transform: translateX(50px);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translate(0) !important;
+    }
+
+    /* Delay helpers */
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.4s; }
+
+    /* Custom Toast Modal for Form Submission Confirmation */
+    .form-modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(3, 7, 18, 0.8);
+      backdrop-filter: blur(10px);
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition-smooth);
+    }
+
+    .form-modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .form-modal-card {
+      width: 90%;
+      max-width: 450px;
+      padding: 3rem 2.5rem;
+      text-align: center;
+      transform: scale(0.9);
+      transition: var(--transition-smooth);
+    }
+
+    .form-modal-overlay.active .form-modal-card {
+      transform: scale(1);
+    }
+
+    .form-modal-icon {
+      width: 70px;
+      height: 70px;
+      background: rgba(0, 242, 254, 0.1);
+      border: 1px solid var(--accent-cyan);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-cyan);
+      margin: 0 auto 1.5rem;
+      box-shadow: var(--shadow-glow);
+    }
+
+    .form-modal-title {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .form-modal-text {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    /* ==========================================
+       13. RESPONSIVE MEDIA QUERIES
+       ========================================== */
+    @media (max-width: 1024px) {
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .education-layout {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 5rem 0;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 350px;
+        height: 100vh;
+        background: rgba(8, 15, 30, 0.96);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-left: 1px solid var(--border-color);
+        flex-direction: column;
+        justify-content: center;
+        gap: 3rem;
+        transition: var(--transition-smooth);
+        z-index: 999;
+      }
+
+      .nav-menu.active {
+        right: 0;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .about-text {
+        order: 2;
+      }
+
+      .avatar-wrapper {
+        order: 1;
+        max-width: 280px;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .footer-layout {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .form-group-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+      .featured-cert {
+        padding: 2rem 1.5rem;
+      }
+      .exp-card {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Decorative glow -->
+  <div class="hero-bg-glow"></div>
+
+  <!-- ==========================================
+       HEADER / NAVIGATION
+       ========================================== -->
+  <header id="header">
+    <div class="container">
+      <a href="#hero" class="logo">
+        PNP CO-OPERATIVES<span class="logo-dot"></span>
+      </a>
+      
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero-section" id="hero">
+    <!-- Interactive Canvas Particles -->
+    <canvas id="particles-canvas"></canvas>
+    
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-title-prefix reveal">WELCOME TO</span>
+        <h1 class="hero-title reveal delay-1">
+          <span class="text-gradient">PNP Co-operatives</span>
+        </h1>
+        <div class="hero-subtitle reveal delay-2">
+          <span id="typed-text"></span><span class="typing-cursor"></span>
+        </div>
+        
+        <div class="hero-badges reveal delay-3">
+          <div class="glow-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            CGPA 9.41 - Generative AI
+          </div>
+          <div class="glow-badge" style="border-color: rgba(121, 40, 202, 0.3); color: #c084fc; background: rgba(121, 40, 202, 0.08);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            Indra College Alumnus
+          </div>
+        </div>
+
+        <div class="hero-actions reveal delay-4">
+          <a href="#projects" class="btn btn-primary">
+            View Projects
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="resume.pdf" download="PNP_Cooperatives_Profile.pdf" class="btn btn-secondary">
+            Download Profile
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT ME SECTION
+       ========================================== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal reveal-left">
+          <span class="section-subtitle">01 / OVERVIEW</span>
+          <h2 class="section-title" style="margin-bottom: 2.5rem;">About Me</h2>
+          <p>
+            I am an enthusiastic <strong>AI/ML Engineer and Generative AI Specialist</strong> dedicated to crafting intelligent systems that solve complex, real-world problems. With a rigorous foundation in deep learning and natural language processing, I specialize in designing and deploying systems leveraging Large Language Models (LLMs) and computer vision architectures.
+          </p>
+          <p>
+            My academic highlights include completing a specialized <strong>Generative AI Certificate</strong> from <strong>Indra College</strong>, graduating with an exceptional academic record of <strong>CGPA 9.41</strong>. This intensive specialization equipped me with advanced skills in prompt engineering, architectural fine-tuning, retrieval-augmented generation (RAG), and generative models.
+          </p>
+          <p>
+            I thrive in the intersection of theory and deployment—bridging state-of-the-art research models to cloud-ready production systems. Whether it is fine-tuning an LLM to align with brand voice, engineering robust RAG pipelines, or optimizing vision models for latency-critical environments, I build systems with precision, speed, and scale in mind.
+          </p>
+        </div>
+
+        <div class="avatar-wrapper reveal reveal-right">
+          <div class="avatar-glow"></div>
+          <div class="avatar-container">
+            <!-- Sleek Interactive Neural Cybernetic Avatar Grid in pure SVG -->
+            <svg viewBox="0 0 400 400" class="profile-svg">
+              <defs>
+                <linearGradient id="cyberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#00f2fe" />
+                  <stop offset="100%" stop-color="#7928ca" />
+                </linearGradient>
+                <radialGradient id="cyberGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.25"/>
+                  <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <!-- Glowing circle background -->
+              <rect x="0" y="0" width="400" height="400" rx="20" fill="url(#cyberGlow)" />
+              
+              <!-- Subtle Digital Coordinate Grid Lines -->
+              <path d="M 0,100 L 400,100 M 0,200 L 400,200 M 0,300 L 400,300 M 100,0 L 100,400 M 200,0 L 200,400 M 300,0 L 300,400" stroke="rgba(255,255,255,0.03)" stroke-width="1" />
+              
+              <!-- Scanning Circle elements -->
+              <circle cx="200" cy="200" r="140" fill="none" stroke="url(#cyberGrad)" stroke-width="1.5" stroke-dasharray="12 6 24 6" class="spin-slow" />
+              <circle cx="200" cy="200" r="110" fill="none" stroke="#00d2ff" stroke-width="1" stroke-dasharray="5 10" class="spin-reverse" />
+              <circle cx="200" cy="200" r="85" fill="none" stroke="#7928ca" stroke-width="1" stroke-opacity="0.6" stroke-dasharray="30 10" class="spin-slow" />
+              
+              <!-- Vector Cyber Avatar -->
+              <g transform="translate(100, 100)">
+                <!-- Cybernetic head structure -->
+                <path d="M 50,140 C 50,60 150,60 150,140 C 150,155 185,190 185,210 L 15,210 C 15,190 50,155 50,140 Z" fill="rgba(11, 21, 40, 0.85)" stroke="url(#cyberGrad)" stroke-width="2" />
+                
+                <!-- Glowing digital visor -->
+                <path d="M 70,85 Q 100,75 130,85 L 125,97 Q 100,90 75,97 Z" fill="#00f2fe" opacity="0.9" />
+                <line x1="60" y1="91" x2="140" y2="91" stroke="#00f2fe" stroke-width="1.5" stroke-dasharray="4 2" />
+                
+                <!-- Pulsing neural network overlay nodes -->
+                <circle cx="100" cy="45" r="4.5" fill="#00f2fe" style="animation: pulse 1.5s infinite;" />
+                <circle cx="60" cy="100" r="4" fill="#7928ca" />
+                <circle cx="140" cy="100" r="4" fill="#7928ca" />
+                
+                <circle cx="70" cy="150" r="5" fill="#00d2ff" />
+                <circle cx="130" cy="150" r="5" fill="#00d2ff" />
+                <circle cx="100" cy="180" r="4.5" fill="#7928ca" style="animation: pulse 2s infinite;" />
+                
+                <!-- Node connection lines representing synapses -->
+                <path d="M 100,45 L 100,85 M 60,100 L 100,85 L 140,100 M 70,150 L 100,180 L 130,150 M 100,85 L 100,180" stroke="rgba(0, 242, 254, 0.4)" stroke-width="1" />
+              </g>
+
+              <!-- Target corners -->
+              <path d="M 30,50 L 30,30 L 50,30" stroke="#00f2fe" stroke-width="2" fill="none" />
+              <path d="M 370,50 L 370,30 L 350,30" stroke="#00f2fe" stroke-width="2" fill="none" />
+              <path d="M 30,350 L 30,370 L 50,370" stroke="#00f2fe" stroke-width="2" fill="none" />
+              <path d="M 370,350 L 370,370 L 350,370" stroke="#00f2fe" stroke-width="2" fill="none" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SKILLS & EXPERTISE SECTION
+       ========================================== -->
+  <section id="skills" style="background-color: #020610;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">02 / CAPABILITIES</span>
+        <h2 class="section-title">Technical Expertise</h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- 1. CORE MACHINE LEARNING -->
+        <div class="skills-category glass-card reveal">
+          <h3>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+            Core ML & DL
+          </h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Python</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="95%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">TensorFlow / Keras</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">PyTorch</span>
+                <span class="skill-percentage">88%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="88%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Computer Vision (OpenCV)</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">NLP (NLTK/SpaCy)</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. GENERATIVE AI & LLMS -->
+        <div class="skills-category glass-card reveal delay-1">
+          <h3>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+            Generative AI
+          </h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Large Language Models (LLMs)</span>
+                <span class="skill-percentage">92%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="92%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">LangChain / LlamaIndex</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Hugging Face Ecosystem</span>
+                <span class="skill-percentage">88%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="88%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Stable Diffusion & Midjourney</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Prompt Engineering / Tuning</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="95%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. TOOLS & DEPLOYMENT -->
+        <div class="skills-category glass-card reveal delay-2">
+          <h3>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path><line x1="12" y1="11" x2="12" y2="17"></line><line x1="9" y1="14" x2="15" y2="14"></line></svg>
+            Tools & MLOps
+          </h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Docker & Containers</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">AWS / GCP Cloud</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="80%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">FastAPI & API Design</span>
+                <span class="skill-percentage">88%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="88%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Git & Version Control</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Vector Databases (Chroma/Pinecone)</span>
+                <span class="skill-percentage">87%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-percent="87%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       EDUCATION & CERTIFICATIONS SECTION
+       ========================================== -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">03 / CREDENTIALS</span>
+        <h2 class="section-title">Education & Certifications</h2>
+      </div>
+
+      <div class="education-layout">
+        <!-- Prominent Indra College Box -->
+        <div class="featured-cert glass-card reveal reveal-left">
+          <div class="featured-cert-glow"></div>
+          
+          <div class="cert-badge-wrapper">
+            <span class="glow-badge" style="border-color: var(--accent-cyan); box-shadow: var(--shadow-glow);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+              FEATURED CREDENTIAL
+            </span>
+          </div>
+          
+          <h4 class="cert-college">Indra College</h4>
+          <h3 class="cert-title">Generative AI Specialization Certificate</h3>
+          
+          <div class="cert-gpa">
+            Graduated with <span class="gpa-highlight">CGPA 9.41</span>
+          </div>
+          
+          <p class="cert-desc">
+            An advanced curriculum specializing in neural network architectures, generative models, pre-training, fine-tuning large language models, prompt construction, and diffusion pipelines. Handled heavy hands-on labs engineering complex systems from scratch.
+          </p>
+
+          <div class="skills-list" style="gap: 0.75rem;">
+            <div class="skill-item" style="flex-direction: row; gap: 0.5rem; font-size: 0.9rem; color: var(--text-secondary);">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="2.5" style="flex-shrink: 0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Advanced LLM Alignment & RAG Architectures
+            </div>
+            <div class="skill-item" style="flex-direction: row; gap: 0.5rem; font-size: 0.9rem; color: var(--text-secondary);">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="2.5" style="flex-shrink: 0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Fine-tuning with PEFT (LoRA, QLoRA) & RLHF
+            </div>
+            <div class="skill-item" style="flex-direction: row; gap: 0.5rem; font-size: 0.9rem; color: var(--text-secondary);">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="2.5" style="flex-shrink: 0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Diffusion Models & Text-to-Image Generation Mechanics
+            </div>
+          </div>
+        </div>
+
+        <!-- Other certificates timeline -->
+        <div class="cert-timeline reveal reveal-right">
+          <div class="timeline-item">
+            <span class="timeline-date">2025</span>
+            <h4 class="timeline-title">Deep Learning Specialization</h4>
+            <p class="timeline-org">DeepLearning.AI / Coursera</p>
+          </div>
+          
+          <div class="timeline-item">
+            <span class="timeline-date">2024</span>
+            <h4 class="timeline-title">AWS Certified Machine Learning – Specialty</h4>
+            <p class="timeline-org">Amazon Web Services</p>
+          </div>
+          
+          <div class="timeline-item">
+            <span class="timeline-date">2024</span>
+            <h4 class="timeline-title">TensorFlow Developer Certificate</h4>
+            <p class="timeline-org">TensorFlow Certificate Program</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">2023</span>
+            <h4 class="timeline-title">Bachelor of Science in Computer Science</h4>
+            <p class="timeline-org">Indra College (Core Undergraduate Foundations)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FEATURED PROJECTS SECTION
+       ========================================== -->
+  <section id="projects" style="background-color: #020610;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">04 / CREATIVE WORKS</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: RAG Chatbot -->
+        <div class="project-card glass-card reveal">
+          <div class="project-image-box">
+            <!-- Custom Vector Icon Design for Code & AI -->
+            <svg class="project-illustration" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="10" r="3" fill="currentColor" fill-opacity="0.1"></circle>
+            </svg>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">LangChain</span>
+              <span class="project-tag">LlamaIndex</span>
+              <span class="project-tag">ChromaDB</span>
+              <span class="project-tag">GPT-4o</span>
+            </div>
+            <h3 class="project-name">AI-Powered Chatbot with RAG</h3>
+            <p class="project-desc">
+              Developed a corporate knowledge Retrieval-Augmented Generation (RAG) assistant that queries deep PDF/Markdown databases. Achieved an 85% reduction in hallucination rates using hybrid semantic search and query reranking algorithms.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">
+                View Project
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+              <a href="#" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Image & Video Platform -->
+        <div class="project-card glass-card reveal delay-1">
+          <div class="project-image-box">
+            <svg class="project-illustration" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5" fill="currentColor" fill-opacity="0.1"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Stable Diffusion</span>
+              <span class="project-tag">PyTorch</span>
+              <span class="project-tag">FastAPI</span>
+              <span class="project-tag">React</span>
+            </div>
+            <h3 class="project-name">Generative Image & Video Platform</h3>
+            <p class="project-desc">
+              Designed a customized text-to-image/video dashboard using Stable Diffusion and ControlNet. Optimized model pipeline execution latency by 40% through TensorRT compilation and dynamic GPU batch processing.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">
+                View Project
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+              <a href="#" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Object Detection -->
+        <div class="project-card glass-card reveal">
+          <div class="project-image-box">
+            <svg class="project-illustration" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="13" r="4" fill="currentColor" fill-opacity="0.1"></circle>
+            </svg>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">YOLO v8</span>
+              <span class="project-tag">PyTorch</span>
+              <span class="project-tag">Docker</span>
+              <span class="project-tag">CUDA</span>
+            </div>
+            <h3 class="project-name">Computer Vision Object Detection System</h3>
+            <p class="project-desc">
+              Engineered a highly precise real-time traffic object detection model using YOLOv8, achieving 93.6% mAP (mean Average Precision). Packaged as a lightweight Docker microservice for real-time edge hardware streaming.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">
+                View Project
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+              <a href="#" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Predictive Dashboard -->
+        <div class="project-card glass-card reveal delay-1">
+          <div class="project-image-box">
+            <svg class="project-illustration" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Scikit-Learn</span>
+              <span class="project-tag">Pandas</span>
+              <span class="project-tag">Streamlit</span>
+              <span class="project-tag">GCP</span>
+            </div>
+            <h3 class="project-name">Predictive Analytics Dashboard</h3>
+            <p class="project-desc">
+              Created an end-to-end telemetry predictive system forecasting user churn and resource anomalies. Managed streaming ETL pipelines handling 2M+ records daily, outputting results in a live GCP Streamlit portal.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">
+                View Project
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+              <a href="#" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Fine-tuned LLM Application -->
+        <div class="project-card glass-card reveal">
+          <div class="project-image-box">
+            <svg class="project-illustration" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2a10 10 0 0 1 7.54 16.59l-1.42-1.42A8 8 0 1 0 5.64 16.6l-1.42 1.42A10 10 0 0 1 12 2z"></path>
+              <path d="M12 6a6 6 0 0 1 4.52 9.95l-1.42-1.42A4 4 0 1 0 8.9 14.5l-1.42 1.42A6 6 0 0 1 12 6z"></path>
+              <circle cx="12" cy="12" r="1.5" fill="currentColor" fill-opacity="0.1"></circle>
+            </svg>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Llama 3</span>
+              <span class="project-tag">LoRA / QLoRA</span>
+              <span class="project-tag">Unsloth</span>
+              <span class="project-tag">W&B</span>
+            </div>
+            <h3 class="project-name">Fine-tuned LLM Application</h3>
+            <p class="project-desc">
+              Fine-tuned a Llama 3 8B parameter model for domain-specific medical code mapping. Applied parameter-efficient QLoRA via Unsloth, resulting in a 4x reduction in training compute cost and 91% alignment accuracy.
+            </p>
+            <div class="project-links">
+              <a href="#" class="project-link">
+                View Project
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+              <a href="#" class="project-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       WORK EXPERIENCE SECTION (Freelance AI)
+       ========================================== -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">05 / TIMELINE</span>
+        <h2 class="section-title">Professional Experience</h2>
+      </div>
+
+      <div class="exp-timeline">
+        <!-- Job 1 -->
+        <div class="exp-item reveal">
+          <div class="exp-marker"></div>
+          <div class="exp-card glass-card">
+            <div class="exp-header">
+              <div class="exp-title">
+                <h3>Freelance AI/ML Engineer</h3>
+                <span class="exp-company">Independent Consulting</span>
+              </div>
+              <span class="exp-date">Jun 2025 – Present</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Architecting custom end-to-end RAG workflows for diverse enterprise clients, slashing indexing costs by 35% through optimal chunking strategy and cache mechanisms.</li>
+              <li>Fine-tuning and quantizing open-source LLMs (Llama, Mistral) for lightweight local deployments, cutting customer service server hosting bills by half.</li>
+              <li>Implementing real-time object tracking algorithms on resource-constrained Edge hardware, maintaining 92% detection confidence at 30 FPS.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="exp-item reveal">
+          <div class="exp-marker"></div>
+          <div class="exp-card glass-card">
+            <div class="exp-header">
+              <div class="exp-title">
+                <h3>AI Specialist & Researcher</h3>
+                <span class="exp-company">Indra Tech Lab Collaborations</span>
+              </div>
+              <span class="exp-date">Oct 2023 – May 2025</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Collaborated on building multi-modal text-to-voice prototyping pipelines using diffusion alignments and transformer speech decoders.</li>
+              <li>Developed advanced evaluation metrics checking for bias and semantic drift in corporate large language models using automated LLM-as-a-judge patterns.</li>
+              <li>Maintained robust CI/CD deployments of deep neural network architectures using AWS SageMaker and Github Actions.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT / GET IN TOUCH
+       ========================================== -->
+  <section id="contact" style="background-color: #020610;">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">06 / COLLABORATION</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Left - info details -->
+        <div class="contact-info-column reveal reveal-left">
+          <div>
+            <p class="contact-blurb">
+              Have an exciting project idea, a position to fill, or just want to chat about the future of Artificial Intelligence and Large Language Models? Feel free to reach out. I'm always open to talking tech!
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <div class="contact-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="contact-detail-content">
+                  <span>EMAIL</span>
+                  <a href="mailto:prachurya.pramil@example.com">prachurya.pramil@example.com</a>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="contact-detail-content">
+                  <span>LOCATION</span>
+                  <p>Pune, Maharashtra, India</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-wrapper">
+            <p style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">FIND ME ON</p>
+            <div class="social-links">
+              <a href="#" class="social-icon" aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </a>
+              <a href="#" class="social-icon" aria-label="Twitter">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right - contact form -->
+        <div class="contact-form-card glass-card reveal reveal-right">
+          <form id="contact-form">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Collaboration" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" class="form-input" placeholder="Tell me about your project..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              Send Message
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-layout">
+        <div class="logo">
+          PNP CO-OPERATIVES<span class="logo-dot"></span>
+        </div>
+        <div class="footer-copy">
+          &copy; 2026 PNP Co-operatives. All Rights Reserved. Hand-crafted with pure HTML, CSS, & JS.
+        </div>
+        <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       FORM CONFIRMATION MODAL
+       ========================================== -->
+  <div class="form-modal-overlay" id="form-modal">
+    <div class="form-modal-card glass-card">
+      <div class="form-modal-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      </div>
+      <h3 class="form-modal-title">Message Sent!</h3>
+      <p class="form-modal-text">Thank you for reaching out. I have received your message and will get back to you as soon as possible.</p>
+      <button class="btn btn-primary" id="close-modal-btn" style="padding: 0.75rem 2.5rem;">Done</button>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       JAVASCRIPT INTERACTIONS
+       ========================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+      // ==========================================
+      // A. HEADER SCROLL & LINK HIGHLIGHTS
+      // ==========================================
+      const header = document.getElementById('header');
+      const navLinks = document.querySelectorAll('.nav-link');
+      
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+        highlightNavLink();
+      });
+
+      function highlightNavLink() {
+        let scrollPosition = window.scrollY + 120;
+        const sections = document.querySelectorAll('section');
+        
+        sections.forEach(section => {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.offsetHeight;
+          const sectionId = section.getAttribute('id');
+          
+          if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+            navLinks.forEach(link => {
+              link.classList.remove('active');
+              if (link.getAttribute('href') === `#${sectionId}`) {
+                // Add border highlight styles if needed or let CSS active class handle
+                link.style.color = '#00f2fe';
+              } else {
+                link.style.color = '';
+              }
+            });
+          }
+        });
+      }
+
+      // ==========================================
+      // B. MOBILE HAMBURGER MENU TOGGLE
+      // ==========================================
+      const menuToggle = document.getElementById('menu-toggle');
+      const navMenu = document.getElementById('nav-menu');
+      const menuLinks = document.querySelectorAll('.nav-menu a');
+
+      menuToggle.addEventListener('click', () => {
+        menuToggle.classList.toggle('active');
+        navMenu.classList.toggle('active');
+      });
+
+      menuLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          menuToggle.classList.remove('active');
+          navMenu.classList.remove('active');
+        });
+      });
+
+      // Close menu if clicking outside
+      document.addEventListener('click', (e) => {
+        if (!navMenu.contains(e.target) && !menuToggle.contains(e.target) && navMenu.classList.contains('active')) {
+          menuToggle.classList.remove('active');
+          navMenu.classList.remove('active');
+        }
+      });
+
+      // ==========================================
+      // C. SMOOTH SCROLL WITH HEADER OFFSET
+      // ==========================================
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          e.preventDefault();
+          const targetId = this.getAttribute('href');
+          if (targetId === '#') return;
+          
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            const headerHeight = header.offsetHeight;
+            const targetPosition = targetElement.offsetTop - headerHeight;
+            
+            window.scrollTo({
+              top: targetPosition,
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
+
+      // ==========================================
+      // D. CANVAS NEURAL NETWORK PARTICLES
+      // ==========================================
+      const canvas = document.getElementById('particles-canvas');
+      const ctx = canvas.getContext('2d');
+      let particlesArray = [];
+      let width, height;
+      
+      const mouse = {
+        x: null,
+        y: null,
+        radius: 120
+      };
+
+      // Handle Resize
+      function resizeCanvas() {
+        const parent = canvas.parentElement;
+        width = canvas.width = parent.offsetWidth;
+        height = canvas.height = parent.offsetHeight;
+        initParticles();
+      }
+      
+      window.addEventListener('resize', resizeCanvas);
+      
+      // Track mouse within hero section
+      canvas.parentElement.addEventListener('mousemove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+      });
+
+      canvas.parentElement.addEventListener('mouseleave', () => {
+        mouse.x = null;
+        mouse.y = null;
+      });
+
+      // Particle Class
+      class Particle {
+        constructor(x, y) {
+          this.x = x;
+          this.y = y;
+          this.vx = (Math.random() - 0.5) * 0.6;
+          this.vy = (Math.random() - 0.5) * 0.6;
+          this.radius = Math.random() * 2 + 1;
+          this.alpha = Math.random() * 0.5 + 0.2;
+        }
+
+        draw() {
+          ctx.beginPath();
+          ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(0, 242, 254, ${this.alpha})`;
+          ctx.shadowBlur = 4;
+          ctx.shadowColor = '#00f2fe';
+          ctx.fill();
+          ctx.shadowBlur = 0; // reset
+        }
+
+        update() {
+          this.x += this.vx;
+          this.y += this.vy;
+
+          // Bounce boundaries
+          if (this.x < 0 || this.x > width) this.vx = -this.vx;
+          if (this.y < 0 || this.y > height) this.vy = -this.vy;
+
+          // Mouse push effect
+          if (mouse.x !== null && mouse.y !== null) {
+            let dx = this.x - mouse.x;
+            let dy = this.y - mouse.y;
+            let dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < mouse.radius) {
+              let force = (mouse.radius - dist) / mouse.radius;
+              let angle = Math.atan2(dy, dx);
+              this.x += Math.cos(angle) * force * 1.5;
+              this.y += Math.sin(angle) * force * 1.5;
+            }
+          }
+        }
+      }
+
+      function initParticles() {
+        particlesArray = [];
+        // Particle density based on screen size
+        const numParticles = Math.floor((width * height) / 9000);
+        const cappedNum = Math.min(Math.max(numParticles, 30), 120);
+        
+        for (let i = 0; i < cappedNum; i++) {
+          const x = Math.random() * width;
+          const y = Math.random() * height;
+          particlesArray.push(new Particle(x, y));
+        }
+      }
+
+      function connectParticles() {
+        const maxDist = 110;
+        for (let a = 0; a < particlesArray.length; a++) {
+          for (let b = a + 1; b < particlesArray.length; b++) {
+            const dx = particlesArray[a].x - particlesArray[b].x;
+            const dy = particlesArray[a].y - particlesArray[b].y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            
+            if (dist < maxDist) {
+              // Fade line based on distance
+              const alpha = (1 - (dist / maxDist)) * 0.18;
+              ctx.beginPath();
+              ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
+              ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
+              ctx.strokeStyle = `rgba(0, 242, 254, ${alpha})`;
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+      }
+
+      function animateParticles() {
+        ctx.clearRect(0, 0, width, height);
+        
+        particlesArray.forEach(p => {
+          p.update();
+          p.draw();
+        });
+        
+        connectParticles();
+        requestAnimationFrame(animateParticles);
+      }
+
+      // Initialize Particles
+      resizeCanvas();
+      animateParticles();
+
+      // ==========================================
+      // E. SUBTITLE TYPING EFFECT
+      // ==========================================
+      const typedTextSpan = document.getElementById('typed-text');
+      const phrases = [
+        "Building Intelligent Systems",
+        "Generative AI Expert",
+        "Deep Learning Specialist",
+        "LLM & MLOps Architect"
+      ];
+      
+      let phraseIdx = 0;
+      let charIdx = 0;
+      let isDeleting = false;
+      let typingSpeed = 80;
+
+      function typeEffect() {
+        const currentPhrase = phrases[phraseIdx];
+        
+        if (isDeleting) {
+          typedTextSpan.textContent = currentPhrase.substring(0, charIdx - 1);
+          charIdx--;
+          typingSpeed = 40; // delete faster
+        } else {
+          typedTextSpan.textContent = currentPhrase.substring(0, charIdx + 1);
+          charIdx++;
+          typingSpeed = 80;
+        }
+
+        // Handle text switches
+        if (!isDeleting && charIdx === currentPhrase.length) {
+          // Pause at full word
+          isDeleting = true;
+          typingSpeed = 2000; 
+        } else if (isDeleting && charIdx === 0) {
+          isDeleting = false;
+          phraseIdx = (phraseIdx + 1) % phrases.length;
+          typingSpeed = 500; // brief pause before typing next
+        }
+
+        setTimeout(typeEffect, typingSpeed);
+      }
+
+      // Start typing loop
+      setTimeout(typeEffect, 1000);
+
+      // ==========================================
+      // F. SCROLL REVEAL (INTERSECTION OBSERVER)
+      // ==========================================
+      const revealElements = document.querySelectorAll('.reveal');
+      
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            
+            // If the element contains skill bars, animate them
+            const skillBars = entry.target.querySelectorAll('.skill-bar-fill');
+            if (skillBars.length > 0) {
+              skillBars.forEach(bar => {
+                const percent = bar.getAttribute('data-percent');
+                bar.style.width = percent;
+              });
+            }
+            // Once revealed, no need to watch it anymore
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.15,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      revealElements.forEach(el => {
+        revealObserver.observe(el);
+      });
+
+      // ==========================================
+      // G. BACK TO TOP BUTTON
+      // ==========================================
+      const backToTopBtn = document.getElementById('back-to-top');
+      
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 800) {
+          backToTopBtn.style.opacity = '1';
+          backToTopBtn.style.pointerEvents = 'auto';
+        } else {
+          backToTopBtn.style.opacity = '0';
+          backToTopBtn.style.pointerEvents = 'none';
+        }
+      });
+
+      backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      });
+
+      // ==========================================
+      // H. GLASSMORPHIC CONTACT FORM LOGIC
+      // ==========================================
+      const contactForm = document.getElementById('contact-form');
+      const formModal = document.getElementById('form-modal');
+      const closeModalBtn = document.getElementById('close-modal-btn');
+
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault(); // Stop page reload
+        
+        // Mock Form Submission Logic
+        // In production, this can hook into Formspree, a mailto API, or server routes.
+        const formData = {
+          name: document.getElementById('name').value,
+          email: document.getElementById('email').value,
+          subject: document.getElementById('subject').value,
+          message: document.getElementById('message').value
+        };
+        
+        // Log info for confirmation
+        console.log('Sending Message:', formData);
+
+        // Show Glassmorphic Modal with visual confirm checkmark
+        formModal.classList.add('active');
+        
+        // Reset form
+        contactForm.reset();
+      });
+
+      closeModalBtn.addEventListener('click', () => {
+        formModal.classList.remove('active');
+      });
+
+      // Close modal if clicking overlay background
+      formModal.addEventListener('click', (e) => {
+        if (e.target === formModal) {
+          formModal.classList.remove('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
